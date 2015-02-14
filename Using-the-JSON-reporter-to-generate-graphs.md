@@ -1,4 +1,8 @@
-The JSON reporter can be used to generate graphs locally rather than using plotly. For example, using [Chart.js](http://www.chartjs.org/) as follows:
+The JSON reporter can be used to generate graphs locally rather than using plotly.
+
+### Chart.js
+
+For example, using [Chart.js](http://www.chartjs.org/) as follows:
 
 #### config.json
     ....
