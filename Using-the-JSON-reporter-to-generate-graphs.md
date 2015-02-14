@@ -1,6 +1,7 @@
 The JSON reporter can be used to generate graphs locally rather than using plotly. For example, using [Chart.js](http://www.chartjs.org/) as follows:
 
-### config.json
+#### config.json
+    ....
     "reporters": {
         "console": null,
         "json": {
@@ -10,8 +11,9 @@ The JSON reporter can be used to generate graphs locally rather than using plotl
             "build": "$BUILD_NUMBER"
         }
     }
+    ....
 
-### results.html
+#### results.html
     <!DOCTYPE html>
     <html>
     <head>
