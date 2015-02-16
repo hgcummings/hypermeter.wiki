@@ -11,7 +11,7 @@ Grunt ('npm install -g grunt-cli`)
 `grunt coverage`
 
 ### Testing the graph reporter
-You'll need environment variables set up with credentials for [plot.ly], e.g.
+You'll need environment variables set up with credentials for [plot.ly](http://plot.ly), e.g.
 `SET PLOTLY_USERNAME=XXXXXX`
 `SET PLOTLY_API_KEY=XXXXXX`
 
